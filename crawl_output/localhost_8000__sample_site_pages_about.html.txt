@@ -1,0 +1,8 @@
+URL: http://localhost:8000/sample_site/pages/about.html
+
+About
+This page contains background information for the demo crawler.
+Topic: Selenium crawling
+Purpose: Extract visible text
+Scope: Same-domain links
+Back to Home

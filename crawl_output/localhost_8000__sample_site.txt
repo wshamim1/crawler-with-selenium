@@ -1,0 +1,9 @@
+URL: http://localhost:8000/sample_site/
+
+Sample Website
+This is a small demo site for crawling with Selenium.
+About Products Contact
+Welcome
+Use this page as the start URL. It links to other pages on the same domain.
+Article
+Web crawling extracts visible text from each page and saves it locally.

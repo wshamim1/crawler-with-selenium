@@ -1,0 +1,8 @@
+URL: http://localhost:8000/sample_site/pages/products.html
+
+Products
+Example product list for crawling:
+Starter Pack
+Pro Pack
+Enterprise Pack
+Back to Home
